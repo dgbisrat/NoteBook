@@ -1,0 +1,1 @@
+*sudo systemctl start mongod* used to run local database
